@@ -68,10 +68,6 @@ k6 • Manual Testing • Automation Testing • Functional • Regression • I
  
 Agile / Scrum • Page Object Model • Object-Oriented Programming
  
-### 🤖 AI Tools
- 
-Claude Code • Codex • ChatGPT • GitHub Copilot • Cursor
- 
 ---
  
 <p align="center"><i>Learning by building, improving by doing. 🚀</i></p>
